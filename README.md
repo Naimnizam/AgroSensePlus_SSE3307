@@ -21,18 +21,3 @@ An **IEEE 830 SRS-compliant**, multi-screen agricultural decision-support deskto
 | **Styling** | Custom JavaFX CSS (`standard.css`, `sunlight.css`) |
 | **Build & Dependency Management** | Apache Maven (`pom.xml`) |
 | **Requirements Specification** | IEEE Std 830-1998 (Software Requirements Specification) |
-
-## 📂 Project Structure
-AgroSensePlus_SSE3307/
-├── src/
-│   └── main/
-│       ├── java/
-│       │   └── com/quadcore/
-│       │       ├── AgroSenseApp.java   # Main JavaFX application, 9-screen UI & state logic
-│       │       └── Launcher.java       # Modular entry-point wrapper for JavaFX runtime
-│       └── resources/
-│           ├── standard.css            # Default indoor/office theme
-│           └── sunlight.css            # High-contrast outdoor sunlight theme
-├── .gitignore
-├── pom.xml                             # Maven configuration & JavaFX dependencies
-└── README.md
