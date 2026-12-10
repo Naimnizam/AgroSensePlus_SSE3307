@@ -1,0 +1,252 @@
+.root {
+    -fx-background-color: #e2e8f0;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.sim-bar {
+    -fx-background-color: #0f172a;
+}
+
+.sim-bar .label {
+    -fx-text-fill: #f8fafc;
+}
+
+.phone-frame {
+    -fx-background-color: #f4f7f5;
+    -fx-border-color: #1e293b;
+    -fx-border-width: 6px;
+    -fx-border-radius: 26px;
+    -fx-background-radius: 26px;
+}
+
+.card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 14px;
+    -fx-background-radius: 14px;
+    -fx-padding: 11px;
+    -fx-cursor: hand;
+}
+
+.weather-card {
+    -fx-background-color: #e0f2fe;
+    -fx-border-color: #bae6fd;
+    -fx-border-radius: 14px;
+    -fx-background-radius: 14px;
+    -fx-padding: 11px;
+}
+
+.soft-green-card {
+    -fx-background-color: #dcfce7;
+    -fx-border-color: #86efac;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 10px;
+}
+
+.soft-green-btn {
+    -fx-background-color: #dcfce7;
+    -fx-text-fill: #15803d;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+}
+
+.warning-card {
+    -fx-background-color: #fef3c7;
+    -fx-border-color: #f59e0b;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 10px;
+}
+
+.warning-card .label {
+    -fx-text-fill: #78350f;
+}
+
+.warning-pill {
+    -fx-background-color: #fef3c7;
+    -fx-text-fill: #b45309;
+    -fx-font-weight: bold;
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.primary-btn {
+    -fx-background-color: #1b6b3a;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+}
+
+.sos-btn {
+    -fx-background-color: #ef5350;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+}
+
+.pill-active {
+    -fx-background-color: #1b6b3a;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20px;
+    -fx-cursor: hand;
+}
+
+.pill-inactive {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #334155;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-cursor: hand;
+}
+
+.cat-tile-active {
+    -fx-background-color: #dcfce7;
+    -fx-border-color: #1b6b3a;
+    -fx-border-width: 2px;
+    -fx-border-radius: 14px;
+    -fx-background-radius: 14px;
+    -fx-padding: 10px;
+}
+
+.input-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+}
+
+.ghost-btn {
+    -fx-background-color: transparent;
+    -fx-font-weight: bold;
+    -fx-font-size: 1.15em;
+    -fx-cursor: hand;
+}
+
+.accent-text {
+    -fx-text-fill: #1b6b3a;
+}
+
+.danger-text {
+    -fx-text-fill: #dc2626;
+}
+
+.muted-text {
+    -fx-text-fill: #64748b;
+}
+
+/* Agronomist Portal Sidebar */
+.agro-sidebar {
+    -fx-background-color: #165b33;
+}
+
+.agro-nav {
+    -fx-background-color: transparent;
+    -fx-text-fill: #dcfce7;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.agro-nav-active {
+    -fx-background-color: #228b49;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+/* Bottom Icon Navigation Bar */
+.nav-bar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1.5px 0 0 0;
+    -fx-background-radius: 0 0 20px 20px;
+}
+
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 5px 3px;
+}
+
+.nav-btn:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.nav-btn .nav-icon {
+    -fx-fill: transparent;
+    -fx-stroke: #475569;
+    -fx-stroke-width: 2.2;
+}
+
+.nav-btn .nav-label {
+    -fx-text-fill: #475569;
+    -fx-font-size: 0.78em;
+    -fx-font-weight: bold;
+}
+
+.nav-btn-active {
+    -fx-background-color: #dcfce7;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 5px 3px;
+}
+
+.nav-btn-active .nav-icon {
+    -fx-fill: transparent;
+    -fx-stroke: #1b6b3a;
+    -fx-stroke-width: 2.5;
+}
+
+.nav-btn-active .nav-label {
+    -fx-text-fill: #1b6b3a;
+    -fx-font-size: 0.78em;
+    -fx-font-weight: bold;
+}
+
+.nav-btn-sos {
+    -fx-background-color: #fee2e2;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 5px 3px;
+}
+
+.nav-btn-sos .nav-icon {
+    -fx-fill: transparent;
+    -fx-stroke: #dc2626;
+    -fx-stroke-width: 2.3;
+}
+
+.nav-btn-sos .nav-label {
+    -fx-text-fill: #dc2626;
+    -fx-font-size: 0.78em;
+    -fx-font-weight: bold;
+}
+
+.nav-btn-sos-active {
+    -fx-background-color: #ef5350;
+    -fx-background-radius: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 5px 3px;
+}
+
+.nav-btn-sos-active .nav-icon {
+    -fx-fill: transparent;
+    -fx-stroke: #ffffff;
+    -fx-stroke-width: 2.5;
+}
+
+.nav-btn-sos-active .nav-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 0.78em;
+    -fx-font-weight: bold;
+}
